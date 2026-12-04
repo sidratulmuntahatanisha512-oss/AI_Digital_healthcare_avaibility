@@ -1,0 +1,5 @@
+item,mean_rural,mean_urban,n_rural,n_urban,mannwhitney_p,p_holm
+time_saving,4.0,4.056,39,36,0.8320653808414753,1.0
+less_cost,3.974,4.139,39,36,0.5041631394139695,1.0
+health_outcome,3.949,4.0,39,36,0.7122743471590232,1.0
+satisfaction,3.769,4.056,39,36,0.08501540475379013,0.3400616190151605

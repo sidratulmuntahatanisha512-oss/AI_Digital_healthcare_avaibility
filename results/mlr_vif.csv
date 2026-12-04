@@ -1,0 +1,9 @@
+variable,vif
+rural,1.254
+female,1.154
+age,1.23
+household_size,1.198
+chronic_condition,1.122
+smartphone_internet_access,1.104
+digital_literacy,1.446
+trust_in_ai,1.185

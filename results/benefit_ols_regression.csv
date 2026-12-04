@@ -1,0 +1,9 @@
+term,coef,ci95_low,ci95_high,p_value,significant
+"C(area, Treatment('Urban'))[T.Rural]",0.03908,-0.19411,0.27227,0.74257,False
+"C(gender, Treatment('Male'))[T.Female]",-0.10361,-0.36418,0.15697,0.43582,False
+age,0.00082,-0.01102,0.01266,0.89174,False
+household_size,0.04252,-0.02733,0.11237,0.23286,False
+chronic_condition,0.05521,-0.20903,0.31946,0.68216,False
+smartphone_internet_access,0.00042,-0.20705,0.2079,0.99682,False
+digital_literacy,0.24409,0.10314,0.38504,0.00069,True
+trust_in_ai,0.31324,0.13043,0.49605,0.00078,True

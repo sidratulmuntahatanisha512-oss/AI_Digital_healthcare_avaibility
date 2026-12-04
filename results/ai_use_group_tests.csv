@@ -1,0 +1,10 @@
+variable,test,statistic,dof,p_value,odds_ratio_haldane,trend_spearman_rho,trend_p,p_holm,significant_holm
+smartphone_internet_access,Chi-square,15.6724,1,7.531465136848701e-05,3.249,,,0.0006778318623163831,True
+digital_literacy,Chi-square,23.3072,4,0.000109931996303395,,0.2751,1.3130981366579741e-06,0.00087945597042716,True
+area,Chi-square,6.6862,1,0.009716194884080508,2.081,,,0.06801336418856355,False
+age_group,Chi-square,9.1663,4,0.05707390720234502,,,,0.34244344321407016,False
+trust_in_ai,Chi-square,7.1779,4,0.1267787478980127,,0.0998,0.08437592287571781,0.6338937394900634,False
+gender,Chi-square,1.0101,1,0.31487864133641696,1.353,,,1.0,False
+chronic_condition,Chi-square,0.5283,1,0.46732165768823153,1.466,,,1.0,False
+health_insurance,Fisher exact,0.1157,1,0.7365873184558545,0.698,,,1.0,False
+division,Chi-square,3.276,7,0.8583462374851182,,,,1.0,False

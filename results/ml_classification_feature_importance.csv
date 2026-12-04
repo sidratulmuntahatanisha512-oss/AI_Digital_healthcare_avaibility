@@ -1,0 +1,12 @@
+feature,permutation_importance_auc_drop
+digital_literacy,0.06957
+smartphone_internet_access,0.05855
+rural,0.01171
+female,0.00363
+chronic_condition,0.00152
+age,-0.00039
+health_insurance,-0.0005
+division_mobile_own_married_women_pct,-0.00232
+trust_in_ai,-0.00361
+division_mobile_own_unmarried_men_pct,-0.00575
+household_size,-0.00703

@@ -1,0 +1,18 @@
+target,predictor,test,chi2,dof,p_value,cramers_v,pct_cells_expected_lt5,significant
+ai_health_use,smartphone_internet_access,Chi-square,15.6724,1,7.531465136848701e-05,0.2363,0.0,True
+ai_health_use,digital_literacy,Chi-square,23.3072,4,0.000109931996303395,0.2787,10.0,True
+ai_health_use,area,Chi-square,6.6862,1,0.009716194884080508,0.1574,0.0,True
+ai_health_use,age_group,Chi-square,9.1663,4,0.05707390720234502,0.1748,20.0,False
+ai_health_use,trust_in_ai,Chi-square,7.1779,4,0.1267787478980127,0.1547,20.0,False
+ai_health_use,gender,Chi-square,1.0101,1,0.31487864133641696,0.0658,0.0,False
+ai_health_use,chronic_condition,Chi-square,0.5283,1,0.46732165768823153,0.054,0.0,False
+ai_health_use,health_insurance,Fisher exact,0.1157,1,0.7365873184558545,0.0393,25.0,False
+ai_health_use,division,Chi-square,3.276,7,0.8583462374851182,0.1045,6.2,False
+smartphone_internet_access,digital_literacy,Chi-square,44.116,4,6.0696031417092795e-09,0.3835,20.0,True
+smartphone_internet_access,trust_in_ai,Chi-square,9.4511,4,0.05076272806242763,0.1775,20.0,False
+smartphone_internet_access,gender,Chi-square,2.2005,1,0.13796415845076976,0.0924,0.0,False
+smartphone_internet_access,age_group,Chi-square,5.5511,4,0.23527709683691386,0.136,20.0,False
+smartphone_internet_access,area,Chi-square,0.2495,1,0.6174237527097125,0.0359,0.0,False
+smartphone_internet_access,division,Chi-square,5.0822,7,0.6499339246441689,0.1302,0.0,False
+smartphone_internet_access,chronic_condition,Chi-square,0.0,1,0.9951857676951035,0.0108,0.0,False
+smartphone_internet_access,health_insurance,Chi-square,0.0,1,1.0,0.011,0.0,False

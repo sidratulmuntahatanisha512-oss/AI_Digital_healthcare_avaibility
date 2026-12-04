@@ -1,0 +1,10 @@
+variable,n_rural,n_urban,mean_rural,mean_urban,median_rural,median_urban,both_groups_normal,welch_t,welch_p,mannwhitney_U,mannwhitney_p,cohens_d,preferred_test,preferred_p,significant,odds_ratio_rural_vs_urban
+age,195,105,37.672,34.714,37.0,33.0,False,2.9728,0.0032510215521602834,12067.0,0.010647440743682093,-0.352,Mann-Whitney U,0.010647440743682093,True,
+household_size,195,105,4.687,4.667,5.0,4.0,False,0.0899,0.9284265813697118,10314.5,0.913826872568565,-0.011,Mann-Whitney U,0.913826872568565,False,
+digital_literacy,195,105,3.062,3.762,3.0,4.0,False,-6.7836,1.1164101779957674e-10,6009.0,4.616770667104682e-10,0.8197,Mann-Whitney U,4.616770667104682e-10,True,
+trust_in_ai,195,105,3.405,3.6,3.0,4.0,False,-2.0222,0.04416690225897941,9110.0,0.09293612436580588,0.2353,Mann-Whitney U,0.09293612436580588,False,
+perceived_benefit,39,36,3.923,4.062,4.0,4.125,True,-1.144,0.25657724049572156,597.0,0.26205773222443207,0.2628,Welch t-test,0.25657724049572156,False,
+ai_health_use (proportion),195,105,0.2,0.343,,,,2.7255,0.006419628541433742,,,0.3238,Two-proportion z-test,0.006419628541433742,True,0.4792
+smartphone_internet_access (proportion),195,105,0.544,0.581,,,,0.6213,0.5343790103904116,,,0.0753,Two-proportion z-test,0.5343790103904116,False,0.8591
+health_insurance (proportion),195,105,0.031,0.057,,,,1.1119,0.26619233983433954,,,0.1301,Two-proportion z-test,0.26619233983433954,False,0.5238
+chronic_condition (proportion),195,105,0.133,0.086,,,,-1.2255,0.22040493956043017,,,-0.1533,Two-proportion z-test,0.22040493956043017,False,1.641

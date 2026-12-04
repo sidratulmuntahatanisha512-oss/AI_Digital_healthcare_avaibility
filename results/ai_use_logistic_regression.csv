@@ -1,0 +1,17 @@
+term,coef,odds_ratio,or_ci95_low,or_ci95_high,p_value,significant
+"C(area, Treatment('Urban'))[T.Rural]",-0.49794,0.60778,0.31639,1.16753,0.13493,False
+"C(gender, Treatment('Male'))[T.Female]",-0.1623,0.85019,0.47475,1.52252,0.58511,False
+C(division)[T.Chattogram],-0.66701,0.51324,0.12042,2.18749,0.36719,False
+C(division)[T.Dhaka],-0.72542,0.48412,0.11852,1.97757,0.31235,False
+C(division)[T.Khulna],-0.71454,0.48942,0.10738,2.23077,0.35588,False
+C(division)[T.Mymensingh],-1.22796,0.29289,0.04774,1.79695,0.1846,False
+C(division)[T.Rajshahi],-0.2422,0.7849,0.17624,3.49572,0.75064,False
+C(division)[T.Rangpur],-0.81383,0.44316,0.08934,2.1982,0.31925,False
+C(division)[T.Sylhet],-0.74822,0.47321,0.08852,2.52971,0.38167,False
+age,-0.01686,0.98328,0.94798,1.01988,0.36586,False
+household_size,0.01048,1.01054,0.86362,1.18245,0.89595,False
+health_insurance,-0.79041,0.45366,0.08844,2.32703,0.34338,False
+chronic_condition,0.7074,2.02871,0.85639,4.80581,0.10791,False
+smartphone_internet_access,0.87203,2.39177,1.24425,4.59757,0.00891,True
+digital_literacy,0.46968,1.59949,1.062,2.40899,0.02458,True
+trust_in_ai,0.15865,1.17193,0.82685,1.66103,0.37265,False

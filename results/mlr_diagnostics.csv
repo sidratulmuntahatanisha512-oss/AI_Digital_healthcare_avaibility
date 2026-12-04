@@ -1,0 +1,2 @@
+shapiro_residuals_W,shapiro_residuals_p,breusch_pagan_lm_p,durbin_watson,max_cooks_distance,n_cooks_gt_4_over_n,max_vif
+0.98998,0.82472,0.06608,2.26975,0.2074,4,1.446
